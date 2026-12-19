@@ -248,6 +248,8 @@ targets:
     settings:
       base:
         GENERATE_INFOPLIST_FILE: true
+        # deletes the empty suite .plists the run leaves (TestDefaultsSweep.swift)
+        INFOPLIST_KEY_NSPrincipalClass: TestDefaultsSweep
         SWIFT_STRICT_CONCURRENCY: complete
 
 schemes:
